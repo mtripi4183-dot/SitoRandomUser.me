@@ -1,0 +1,55 @@
+
+.stats-main {
+  flex: 1 0 auto;
+  padding: 3rem 0 4rem;
+  background: var(--mist);
+}
+
+.stats-intro { max-width: 640px; margin-bottom: 2.5rem; }
+.stats-intro h1 {
+  font-weight: 700;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin-bottom: .75rem;
+}
+.stats-intro p { color: var(--muted); font-size: 1.05rem; margin-bottom: 1.25rem; }
+
+.kpi {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.25rem 1.4rem;
+  height: 100%;
+  display: flex; flex-direction: column; gap: .15rem;
+}
+.kpi-value {
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  font-weight: 700; letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.kpi-label { color: var(--muted); font-size: .88rem; }
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: clamp(1.1rem, 3vw, 2rem);
+}
+.panel h2 { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 1.25rem; }
+.panel .form-label { font-size: .88rem; color: var(--muted); margin-bottom: .3rem; }
+.panel .form-control {
+  border-radius: 12px; border-color: var(--line); padding: .6rem .8rem;
+  font-variant-numeric: tabular-nums;
+}
+.panel .form-control:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(0,0,0,.08); }
+
+.chart-box { position: relative; height: 340px; }
+.chart-box-pie { height: 300px; }
+
+@media (max-width: 575.98px) {
+  .chart-box { height: 280px; }
+  .chart-box-pie { height: 260px; }
+  .stats-main { padding-top: 2rem; }
+}
